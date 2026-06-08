@@ -1,0 +1,14 @@
+{
+  "name": "演唱會代搶",
+  "short_name": "代搶票",
+  "description": "演唱會代搶購票系統",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#111111",
+  "theme_color": "#111111",
+  "orientation": "portrait",
+  "icons": [
+    { "src": "icon-192.png", "sizes": "192x192", "type": "image/png" },
+    { "src": "icon-512.png", "sizes": "512x512", "type": "image/png" }
+  ]
+}
